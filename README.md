@@ -10,5 +10,5 @@
 
   ## Latest version
   <a href="https://github.com/pnedyalkov91/advanced-weather-widget/releases">
-    <img src="https://img.shields.io/badge/AdvancedWeatherWidget-null-orange" alt="AdvancedWeatherWidget-null">
+    <img src="https://img.shields.io/badge/AdvancedWeatherWidget-1.9.1-orange" alt="AdvancedWeatherWidget-1.9.1">
   </a>
