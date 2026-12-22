@@ -1,0 +1,8 @@
+package:
+    name: plasma6-applets-advanced-weather-widget
+    type: aur
+    url: https://aur.archlinux.org/packages/plasma6-applets-advanced-weather-widget
+    source: https://github.com/pnedyalkov91/advanced-weather-widget/archive/refs/tags/$version.tar.gz
+    version: $version
+    update-required: $update-required
+    last-checked: $last-checked
