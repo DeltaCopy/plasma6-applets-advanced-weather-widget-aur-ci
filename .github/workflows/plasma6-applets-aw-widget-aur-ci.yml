@@ -35,13 +35,6 @@ jobs:
     needs: GetLatestVersion
     container: archlinux:latest
     steps:
-      - name: Checkout local
-        uses: actions/checkout@v6.0.2
-        with:
-          repository: ${{ github.repository }}
-          sparse-checkout: .github/assets
-          sparse-checkout-cone-mode: false
-
       - name: System update
         run: pacman -Syu --noconfirm
       - name: Install sudo and compile dependencies
@@ -50,6 +43,13 @@ jobs:
           # base-devel includes build dependencies (fakeroot, make, gcc, pkgconf)
           # git to clone repositories
           pacman -Syq base-devel openssh git --noconfirm
+
+      - name: Checkout local
+        uses: actions/checkout@v6.0.2
+        with:
+          repository: ${{ github.repository }}
+          sparse-checkout: .github/assets
+          sparse-checkout-cone-mode: false
 
       - name: Setup build user
         run: |
