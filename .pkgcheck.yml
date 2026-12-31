@@ -4,5 +4,5 @@ package:
     url: https://aur.archlinux.org/packages/plasma6-applets-advanced-weather-widget
     source: https://github.com/pnedyalkov91/advanced-weather-widget/archive/refs/tags/1.9.4.tar.gz
     version: 1.9.4
-    update-required: true
-    last-checked: 2026-12-30 04:11:41
+    update-required: false
+    last-checked: 2026-12-31 04:23:00
